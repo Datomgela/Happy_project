@@ -1,0 +1,178 @@
+
+:root {
+	--bg: #f6fbff;
+	--card: #ffffff;
+	--text: #1b2838;
+	--muted: #506070;
+	--accent: #5b9bd5;
+	--radius: 10px;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+	background: linear-gradient(180deg, #eef7ff 0%, var(--bg) 100%);
+	color: var(--text);
+	-webkit-font-smoothing: antialiased;
+	line-height: 1.6;
+}
+
+.container {
+	max-width: 900px;
+	margin: 0 auto;
+	padding: 28px;
+}
+
+.site-header {
+	background: linear-gradient(90deg, #ffffff99, #f0f8ff99);
+	box-shadow: 0 2px 6px rgba(15, 23, 42, 0.06);
+}
+
+.site-header .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 18px 28px;
+}
+
+.site-header h1 {
+	margin: 0;
+	font-size: 1.5rem;
+	color: var(--accent);
+}
+
+article {
+	background: var(--card);
+	border-radius: var(--radius);
+	padding: 24px;
+	margin-top: 20px;
+	box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+}
+
+section + section {
+	margin-top: 18px;
+}
+
+h2 {
+	color: var(--text);
+	margin: 0 0 10px 0;
+}
+
+p {
+	margin: 0 0 12px 0;
+}
+
+.source {
+	font-size: 0.9rem;
+	color: var(--muted);
+}
+
+.site-footer {
+	margin-top: 28px;
+	padding: 18px 0;
+	color: var(--muted);
+	text-align: center;
+}
+
+#theme-toggle {
+	background: transparent;
+	border: 1px solid var(--accent);
+	color: var(--accent);
+	padding: 8px 12px;
+	border-radius: 8px;
+	cursor: pointer;
+}
+
+#theme-toggle:focus {
+	outline: 3px solid #cfe8ff;
+}
+
+/* Dark theme */
+:root.dark {
+	--bg: #08101a;
+	--card: #0b1620;
+	--text: #e6f0fb;
+	--muted: #9fb2c8;
+	--accent: #6fb3ff;
+}
+
+@media (max-width: 600px) {
+	.container {
+		padding: 18px;
+	}
+
+	.site-header .container {
+		padding: 12px;
+	}
+}
+
+/* Images */
+figure {
+	margin: 14px 0;
+	padding: 0;
+}
+
+figure img {
+	width: 100%;
+	height: auto;
+	display: block;
+	border-radius: 8px;
+	box-shadow: 0 6px 18px rgba(16, 24, 40, 0.06);
+}
+
+figure figcaption {
+	font-size: 0.9rem;
+	color: var(--muted);
+	margin-top: 8px;
+}
+
+.hero img {
+	object-fit: cover;
+	max-height: 360px;
+}
+
+.comic img {
+	max-height: 320px;
+}
+
+/* Gallery: keep illustrations modest size and tidy */
+.gallery {
+	display: flex;
+	gap: 18px;
+	justify-content: center;
+	align-items: flex-start;
+	flex-wrap: wrap;
+	margin-top: 8px;
+}
+
+.gallery figure {
+	max-width: 340px;
+	flex: 1 1 300px;
+	margin: 0;
+}
+
+.gallery img {
+	width: 100%;
+	height: auto;
+	border-radius: 8px;
+	border: 1px solid rgba(16, 24, 40, 0.06);
+	padding: 6px;
+	background: linear-gradient(180deg, #ffffffaa, #ffffff00);
+}
+
+.gallery figcaption {
+	font-size: 0.9rem;
+	color: var(--muted);
+	text-align: center;
+	margin-top: 8px;
+	font-style: italic;
+}
